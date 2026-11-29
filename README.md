@@ -30,7 +30,7 @@ That's led me down rabbit holes into **OS internals, kernel source, GPU/driver b
 <td valign="top">
 
 - A business management system
-- A Filipino spider derby game in **Three.js**
+- [A Filipino spider derby game](https://github.com/evolto06/damang-damang) in **Three.js**
 - A small 3v3 MOBA
 - A project tracker
 
@@ -85,7 +85,9 @@ That's led me down rabbit holes into **OS internals, kernel source, GPU/driver b
 | 🔌 **Embedded / hardware** | Arduino-based ALU builds |
 | 🧮 **Algorithms on real problems** | Graph pathfinding for indoor navigation |
 | 🌐 **Full-stack web** | PHP/MySQL apps, and exploring Next.js/Supabase |
-| 🎮 **Games from scratch** | [Base Defenders](https://github.com/evolto06/BaseDefenders): a tower defense game in plain Java on an Entity-Component-System, no libraries or asset files |
+| 🎮 **Games from scratch** | [Base Defenders](https://github.com/evolto06/BaseDefenders): a tower defense game in plain Java on an Entity-Component-System, no libraries or asset files<br/>[kta](https://github.com/evolto06/kta): a top-down survivor game in C++ and SFML 3, also on an ECS |
+| 🪟 **Desktop apps** | [Pane](https://github.com/evolto06/Pane): a minimal, keyboard-first Windows browser on WinUI 3 and WebView2, with a tracker shield, reading mode, tab sleep, and split view |
+| 📱 **Offline-first mobile** | [hakwat](https://github.com/evolto06/hakwat): an Android workout logger in Flutter that keeps all data on-device in SQLite, with JSON export |
 
 ---
 
