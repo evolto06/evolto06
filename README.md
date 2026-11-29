@@ -62,11 +62,11 @@ That's led me down rabbit holes into **OS internals, kernel source, GPU/driver b
 <table>
 <tr>
 <td width="170"><b>Languages</b></td>
-<td><img src="https://skillicons.dev/icons?i=ts,rust,c,py,java,mysql,html,css&perline=8" height="40" alt="TypeScript, Rust, C, Python, Java, SQL, HTML5, CSS3"/></td>
+<td><img src="https://skillicons.dev/icons?i=ts,rust,c,cpp,cs,py,java,dart,mysql,html,css&perline=11" height="40" alt="TypeScript, Rust, C, C++, C#, Python, Java, Dart, SQL, HTML5, CSS3"/></td>
 </tr>
 <tr>
 <td><b>Frameworks & libraries</b></td>
-<td><img src="https://skillicons.dev/icons?i=react,nextjs,threejs,vite,sklearn&perline=8" height="40" alt="React, Next.js, Three.js, Vite, scikit-learn"/> <sub>&nbsp;+ Tkinter</sub></td>
+<td><img src="https://skillicons.dev/icons?i=react,nextjs,threejs,vite,flutter,dotnet,sklearn&perline=8" height="40" alt="React, Next.js, Three.js, Vite, Flutter, .NET, scikit-learn"/> <sub>&nbsp;+ Tkinter, SFML</sub></td>
 </tr>
 <tr>
 <td><b>Also worked with</b></td>
