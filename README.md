@@ -1,99 +1,49 @@
-<div align="center">
+<h1>
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/evolto06/evolto06/main/profile/header-dark.svg"/>
+<img src="https://raw.githubusercontent.com/evolto06/evolto06/main/profile/header.svg" width="100%" alt="Eusef Karl Blancada, computer science student at the University of the Philippines Visayas"/>
+</picture>
+</h1>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0d1117,55:1f3a5f,100:3178C6&text=Hi,%20I%27m%20Eusef&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=CS%20student%20@%20University%20of%20the%20Philippines%20Visayas&descSize=16&descAlignY=57" width="100%" alt="Hi, I'm Eusef — CS student @ University of the Philippines Visayas"/>
+I like understanding *how* things work under the hood: not just using the abstraction, but poking at what's underneath it. So my projects are sorted here by how far down they go.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=3178C6&center=true&vCenter=true&width=560&height=32&lines=Full-stack%2C+happiest+closer+to+the+metal;OS+internals+%C2%B7+kernel+source+%C2%B7+digital+logic;Learning+Rust+one+project+at+a+time" alt="Full-stack, happiest closer to the metal"/>
+Lately most of my commits are full-stack TypeScript, and I'm learning Rust one project at a time.
 
-<br/>
+[Email](mailto:eusefkarl@gmail.com) &nbsp; [LinkedIn](https://www.linkedin.com/in/eusefkarl/) &nbsp; [Website](https://eusefkarl.vercel.app)
 
-<a href="mailto:eusefkarl@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://www.linkedin.com/in/eusefkarl/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<img src="https://komarev.com/ghpvc/?username=evolto06&style=flat-square&color=555555&label=profile+views" alt="Profile views"/>
+### <img src="https://raw.githubusercontent.com/evolto06/evolto06/main/profile/layer-browser.svg" width="58" align="center" alt=""/>&nbsp; Browser
 
-</div>
+- **Conference and workshop platforms** in Next.js, with content admin panels, registration, and certificate checks.
+- **[Damang-Damang](https://github.com/evolto06/damang-damang)** is a Filipino spider derby game in Three.js. Fight on silk against a bot or a friend.
+- **[Flightdeck](https://github.com/evolto06/flightdeck-antigravity)** is a sidebar for Google Antigravity that shows its subagents working live.
 
----
+<a href="https://github.com/evolto06/damang-damang"><img src="https://raw.githubusercontent.com/evolto06/damang-damang/main/docs/gameplay.png" width="560" alt="Damang-Damang gameplay: one spider swings on a silk thread below a stick while the other holds on above"/></a>
 
-## About me
+### <img src="https://raw.githubusercontent.com/evolto06/evolto06/main/profile/layer-phone.svg" width="58" align="center" alt=""/>&nbsp; Phone
 
-> I like understanding *how* things work under the hood — not just using the abstraction, but poking at what's underneath it.
+- **[hakwat](https://github.com/evolto06/hakwat)** is an offline Android workout logger in Flutter. All data stays on the device in SQLite, with JSON export.
+- **[Tinir](https://github.com/cmsc128-GitUpAndGo/Tinir)** helps UPV students find a place to stay. Built with a team in Expo and Supabase.
+- **An Android idle game** in Kotlin and Jetpack Compose, in progress.
 
-That's led me down rabbit holes into **OS internals, kernel source, GPU/driver behavior, and digital logic design**, alongside regular coursework in algorithms and systems programming. My projects span web development, systems programming, and digital logic, with an emphasis on how software and hardware fit together.
+### <img src="https://raw.githubusercontent.com/evolto06/evolto06/main/profile/layer-desktop.svg" width="58" align="center" alt=""/>&nbsp; Desktop
 
-<table>
-<tr>
-<th width="33%">🚧 Building</th>
-<th width="33%">🌱 Learning</th>
-<th width="33%">🎯 Focus areas</th>
-</tr>
-<tr>
-<td valign="top">
+- **[crisp-ui](https://github.com/evolto06/crisp-ui)** is a Rust UI library on GPUI with no web view, themed from a few base colors. Early version.
+- **[Pane](https://github.com/evolto06/Pane)** is a minimal, keyboard-first Windows browser on WinUI 3 and WebView2, with a tracker shield, reading mode, tab sleep, and split view.
+- **[melomae](https://github.com/evolto06/melomae)** restores compressed music on your own machine with an ML model. It's my fork of [WhiteLicorice/melomae](https://github.com/WhiteLicorice/melomae), where I work on inference and provenance.
+- **[FateGrandCalculator](https://github.com/evolto06/FateGrandCalculator)** is a Fate/Grand Order damage calculator in Rust that shows its working.
 
-- A business management system
-- [A Filipino spider derby game](https://github.com/evolto06/damang-damang) in **Three.js**
-- A small 3v3 MOBA
-- A project tracker
+<a href="https://github.com/evolto06/crisp-ui"><img src="https://raw.githubusercontent.com/evolto06/crisp-ui/main/docs/images/dashboard.png" width="560" alt="A shop dashboard built with crisp-ui, with summary cards, a line chart and a donut chart"/></a>
 
-</td>
-<td valign="top">
+### <img src="https://raw.githubusercontent.com/evolto06/evolto06/main/profile/layer-scratch.svg" width="58" align="center" alt=""/>&nbsp; From scratch
 
-- **Rust**, through projects (see *FateGrandCalculator*)
-- Kernel internals & x86 assembly, for fun
-- AI Engineering
-- Data Engineering
+- **[kta](https://github.com/evolto06/kta)** is a top-down survivor game in C++ and SFML 3, on an Entity-Component-System.
+- **[Base Defenders](https://github.com/evolto06/BaseDefenders)** is a tower defense game in plain Java, also on an ECS, with no libraries or asset files.
 
-</td>
-<td valign="top">
+### <img src="https://raw.githubusercontent.com/evolto06/evolto06/main/profile/layer-metal.svg" width="58" align="center" alt=""/>&nbsp; Bare metal
 
-- Software Development
-- Backend Engineering
-- AI Engineering / ML
-- Low-Level / Embedded Systems
-- Full Stack Web Development
+- **[BootBreaker](https://github.com/Pascasio-s-Tweakers/bootbreaker)** is a Breakout-style game in 16-bit x86 assembly that boots with no operating system. Built with a team.
 
-</td>
-</tr>
-</table>
-
----
-
-## Tech stack
-
-<table>
-<tr>
-<td width="170"><b>Languages</b></td>
-<td><img src="https://skillicons.dev/icons?i=ts,rust,c,cpp,cs,py,java,dart,mysql,html,css&perline=11" height="40" alt="TypeScript, Rust, C, C++, C#, Python, Java, Dart, SQL, HTML5, CSS3"/></td>
-</tr>
-<tr>
-<td><b>Frameworks & libraries</b></td>
-<td><img src="https://skillicons.dev/icons?i=react,nextjs,threejs,vite,flutter,dotnet,sklearn&perline=8" height="40" alt="React, Next.js, Three.js, Vite, Flutter, .NET, scikit-learn"/> <sub>&nbsp;+ Tkinter, SFML</sub></td>
-</tr>
-<tr>
-<td><b>Also worked with</b></td>
-<td><img src="https://skillicons.dev/icons?i=arduino,php,supabase&perline=8" height="40" alt="Arduino, PHP, Supabase"/></td>
-</tr>
-</table>
-
----
-
-## How I build
-
-> I like projects that force me to understand a system end-to-end rather than just gluing libraries together.
-
-| | |
-|:--|:--|
-| 🔌 **Embedded / hardware** | Arduino-based ALU builds |
-| 🧮 **Algorithms on real problems** | Graph pathfinding for indoor navigation |
-| 🌐 **Full-stack web** | PHP/MySQL apps, and exploring Next.js/Supabase |
-| 🎮 **Games from scratch** | [Base Defenders](https://github.com/evolto06/BaseDefenders): a tower defense game in plain Java on an Entity-Component-System, no libraries or asset files<br/>[kta](https://github.com/evolto06/kta): a top-down survivor game in C++ and SFML 3, also on an ECS |
-| 🪟 **Desktop apps** | [Pane](https://github.com/evolto06/Pane): a minimal, keyboard-first Windows browser on WinUI 3 and WebView2, with a tracker shield, reading mode, tab sleep, and split view |
-| 📱 **Offline-first mobile** | [hakwat](https://github.com/evolto06/hakwat): an Android workout logger in Flutter that keeps all data on-device in SQLite, with JSON export |
-
----
-
-## GitHub stats
-
-<div align="center">
+## Activity
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/evolto06/evolto06/main/profile/stats-dark.svg"/>
@@ -104,21 +54,6 @@ That's led me down rabbit holes into **OS internals, kernel source, GPU/driver b
 <img height="165" src="https://raw.githubusercontent.com/evolto06/evolto06/main/profile/top-langs.svg" alt="Eusef's top languages"/>
 </picture>
 
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=evolto06&hide_border=true&theme=github-dark-blue"/>
-<img src="https://streak-stats.demolab.com/?user=evolto06&hide_border=true" alt="Eusef's GitHub streak stats"/>
-</picture>
+If something here overlaps with what you're building, open an issue or send me an email.
 
-</div>
-
----
-
-<div align="center">
-
-**📫 Feel free to open an issue or reach out if something here overlaps with what you're building.**
-
-<sub>Last updated: December 2, 2026</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:0d1117,55:1f3a5f,100:3178C6" width="100%" alt=""/>
-
-</div>
+<sub>Last updated: December 27, 2026</sub>
