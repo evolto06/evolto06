@@ -1,0 +1,61 @@
+name: Update stats cards
+
+on:
+  schedule:
+    - cron: "17 18 * * *" # daily, 02:17 in Manila
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/stats-cards.yml]
+
+concurrency: stats-cards
+
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      # one at a time, so the two themes never push over each other
+      max-parallel: 1
+      matrix:
+        include:
+          - { suffix: "", theme: default }
+          - { suffix: -dark, theme: github_dark }
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+
+      # fail_on_error keeps the last good card if GitHub's API has a bad day
+      - name: Stats card
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_rank=true&hide_border=true&theme=${{ matrix.theme }}
+          path: profile/stats${{ matrix.suffix }}.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          core_version: "2.3.1"
+          fail_on_error: "true"
+
+      - name: Top languages card
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&hide_border=true&theme=${{ matrix.theme }}
+          path: profile/top-langs${{ matrix.suffix }}.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          core_version: "2.3.1"
+          fail_on_error: "true"
+
+      - name: Commit changed cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile
+          git diff --cached --quiet && exit 0
+          git commit -m "meta: refresh stats cards"
+          git pull --rebase origin main
+          git push origin HEAD:main
