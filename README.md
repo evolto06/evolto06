@@ -96,12 +96,12 @@ That's led me down rabbit holes into **OS internals, kernel source, GPU/driver b
 <div align="center">
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=evolto06&show_icons=true&hide_rank=true&hide_border=true&theme=github_dark"/>
-<img height="165" src="https://github-readme-stats.shion.dev/api?username=evolto06&show_icons=true&hide_rank=true&hide_border=true" alt="Eusef's GitHub stats"/>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/evolto06/evolto06/main/profile/stats-dark.svg"/>
+<img height="165" src="https://raw.githubusercontent.com/evolto06/evolto06/main/profile/stats.svg" alt="Eusef's GitHub stats"/>
 </picture>
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=evolto06&layout=compact&hide_border=true&theme=github_dark"/>
-<img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=evolto06&layout=compact&hide_border=true" alt="Eusef's top languages"/>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/evolto06/evolto06/main/profile/top-langs-dark.svg"/>
+<img height="165" src="https://raw.githubusercontent.com/evolto06/evolto06/main/profile/top-langs.svg" alt="Eusef's top languages"/>
 </picture>
 
 <picture>
