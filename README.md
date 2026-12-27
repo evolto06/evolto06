@@ -51,6 +51,11 @@ Lately most of my commits are full-stack TypeScript, and I'm learning Rust one p
 <img height="165" src="https://raw.githubusercontent.com/evolto06/evolto06/main/profile/top-langs.svg" alt="Eusef's top languages"/>
 </picture>
 
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=evolto06&hide_border=true&theme=github-dark-blue"/>
+<img src="https://streak-stats.demolab.com/?user=evolto06&hide_border=true" alt="Eusef's GitHub streak stats"/>
+</picture>
+
 If something here overlaps with what you're building, open an issue or send me an email.
 
 <sub>Last updated: December 27, 2026</sub>
