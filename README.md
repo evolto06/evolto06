@@ -14,10 +14,7 @@ Lately most of my commits are full-stack TypeScript, and I'm learning Rust one p
 ### <img src="https://raw.githubusercontent.com/evolto06/evolto06/main/profile/layer-browser.svg" width="58" align="center" alt=""/>&nbsp; Browser
 
 - **Conference and workshop platforms** in Next.js, with content admin panels, registration, and certificate checks.
-- **[Damang-Damang](https://github.com/evolto06/damang-damang)** is a Filipino spider derby game in Three.js. Fight on silk against a bot or a friend.
 - **[Flightdeck](https://github.com/evolto06/flightdeck-antigravity)** is a sidebar for Google Antigravity that shows its subagents working live.
-
-<a href="https://github.com/evolto06/damang-damang"><img src="https://raw.githubusercontent.com/evolto06/damang-damang/main/docs/gameplay.png" width="560" alt="Damang-Damang gameplay: one spider swings on a silk thread below a stick while the other holds on above"/></a>
 
 ### <img src="https://raw.githubusercontent.com/evolto06/evolto06/main/profile/layer-phone.svg" width="58" align="center" alt=""/>&nbsp; Phone
 
