@@ -29,8 +29,6 @@ Lately most of my commits are full-stack TypeScript, and I'm learning Rust one p
 - **[melomae](https://github.com/evolto06/melomae)** restores compressed music on your own machine with an ML model. It's my fork of [WhiteLicorice/melomae](https://github.com/WhiteLicorice/melomae), where I work on inference and provenance.
 - **[FateGrandCalculator](https://github.com/evolto06/FateGrandCalculator)** is a Fate/Grand Order damage calculator in Rust that shows its working.
 
-<a href="https://github.com/evolto06/crisp-ui"><img src="https://raw.githubusercontent.com/evolto06/crisp-ui/main/docs/images/dashboard.png" width="560" alt="A shop dashboard built with crisp-ui, with summary cards, a line chart and a donut chart"/></a>
-
 ### <img src="https://raw.githubusercontent.com/evolto06/evolto06/main/profile/layer-scratch.svg" width="58" align="center" alt=""/>&nbsp; From scratch
 
 - **[kta](https://github.com/evolto06/kta)** is a top-down survivor game in C++ and SFML 3, on an Entity-Component-System.
