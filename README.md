@@ -41,12 +41,12 @@ Lately most of my commits are full-stack TypeScript, and I'm learning Rust one p
 ## Activity
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/evolto06/evolto06/main/profile/stats-dark.svg"/>
-<img height="165" src="https://raw.githubusercontent.com/evolto06/evolto06/main/profile/stats.svg" alt="Eusef's GitHub stats"/>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/evolto06/github-stats/generated/overview.svg#gh-dark-mode-only"/>
+<img src="https://raw.githubusercontent.com/evolto06/github-stats/generated/overview.svg" alt="Eusef's GitHub statistics"/>
 </picture>
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/evolto06/evolto06/main/profile/top-langs-dark.svg"/>
-<img height="165" src="https://raw.githubusercontent.com/evolto06/evolto06/main/profile/top-langs.svg" alt="Eusef's top languages"/>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/evolto06/github-stats/generated/languages.svg#gh-dark-mode-only"/>
+<img src="https://raw.githubusercontent.com/evolto06/github-stats/generated/languages.svg" alt="Languages Eusef uses, by file size"/>
 </picture>
 
 <picture>
@@ -56,4 +56,4 @@ Lately most of my commits are full-stack TypeScript, and I'm learning Rust one p
 
 If something here overlaps with what you're building, open an issue or send me an email.
 
-<sub>Last updated: December 27, 2026</sub>
+<sub>Last updated: December 28, 2026</sub>
